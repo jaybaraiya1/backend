@@ -1,0 +1,5 @@
+node_model_modules/
+
+.env
+
+helpdesk.db
